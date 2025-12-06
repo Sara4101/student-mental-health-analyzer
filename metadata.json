@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Student Stress Guardian",
+  "description": "A React frontend for predicting student stress levels using a FastAPI backend, enhanced with Gemini-powered personalized wellness advice.",
+  "requestFramePermissions": []
+}
